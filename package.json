@@ -1,0 +1,26 @@
+{
+  "name": "school-management-assignment",
+  "version": "1.0.0",
+  "description": "API that serves two calls",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kshitjj/School-Management-Assignment.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kshitjj/School-Management-Assignment/issues"
+  },
+  "homepage": "https://github.com/kshitjj/School-Management-Assignment#readme",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^4.22.1",
+    "express-validator": "^7.3.2",
+    "mongoose": "^9.4.1"
+  }
+}
